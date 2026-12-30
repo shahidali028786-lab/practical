@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Profile Cards</title>
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: #f4f6f9;
+      font-family: "Segoe UI", Arial, sans-serif;
+      display: flex;
+      flex-direction: column; /* Cards aur footer ko upar-neeche rakhne ke liye */
+      justify-content: space-between; /* Cards ko beech mein aur footer ko bottom mein rakhne ke liye */
+    }
+
+    .card-container {
+      display: flex;
+      flex-direction: row;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 24px;
+      padding: 24px;
+      margin: auto; /* Cards ko screen ke center mein rakhne ke liye */
+    }
+
+    .card {
+      width: 200px;
+      padding: 24px 16px;
+      background: #ffffff;
+      border-radius: 8px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .avatar {
+      width: 56px;
+      height: 56px;
+      margin-bottom: 12px;
+      border-radius: 50%;
+      background: #007bff;
+      color: #ffffff;
+      font-size: 18px;
+      font-weight: 600;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .name {
+      margin: 0 0 6px;
+      font-size: 16px;
+      font-weight: 700;
+      color: #1f2933;
+    }
+
+    .info {
+      margin: 2px 0;
+      font-size: 13px;
+      color: #52606d;
+    }
+
+    /* Footer ko bottom-left mein set karne ke liye CSS */
+    footer {
+      padding: 16px 24px;
+      text-align: left;
+      width: 100%;
+    }
+
+    footer h5, footer p {
+      margin: 2px 0;
+      color: #334e68;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card-container">
+    <div class="card">
+      <div class="avatar">JK</div>
+      <h3 class="name">Jeet Kumar</h3>
+      <p class="info">B.Tech - CSE</p>
+      <p class="info">Roll No: 21CS1007</p>
+      <p class="info">1st Year</p>
+    </div>
+
+    <div class="card">
+      <div class="avatar">AR</div>
+      <h3 class="name">Asha Rani</h3>
+      <p class="info">B.Tech - IT</p>
+      <p class="info">Roll No: 21IT1012</p>
+      <p class="info">1st Year</p>
+    </div>
+
+    <div class="card">
+      <div class="avatar">RK</div>
+      <h3 class="name">Rohit Kumar</h3>
+      <p class="info">B.Tech - ECE</p>
+      <p class="info">Roll No: 21EC1009</p>
+      <p class="info">1st Year</p>
+    </div>
+  </div>
+
+  <!-- Footer ko body tag ke andar rakha gaya hai -->
+   <footer>
+        <h4>NAME-SHAHID ALI </h4>
+        <p>ADDMISSION NO-2026B15310404</p>
+    </footer>
+
+</body>
+</html>
+//SHAHID ALI
